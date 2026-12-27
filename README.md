@@ -1,4 +1,4 @@
-https://github.com/NXGHTMXRE007/yandex1
+https://github.com/NXGHTMXRE007/yandex2
 
 **Студент:** Евдокимов Иван Александрович
 **Группа:** ПИЖ-б-о-25-2(1)
